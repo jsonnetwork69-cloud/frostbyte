@@ -13,6 +13,9 @@
   "license": "MIT",
   "icon": "assets/frostbyte/icon.png",
   "environment": "client",
+  "mixins": [
+    "frostbyte.mixins.json"
+  ],
   "entrypoints": {
     "client": [
       "net.frostbyte.FrostByteClient"
