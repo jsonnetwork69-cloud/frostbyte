@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "frostbyte",
+  "version": "${version}",
+  "name": "FrostByte",
+  "description": "Client-side optimisation mod: culls unseen chunks, entities and particles before they ever reach the renderer.",
+  "authors": [
+    "ratman4080"
+  ],
+  "contact": {
+    "homepage": "https://fabricmc.net/"
+  },
+  "license": "MIT",
+  "icon": "assets/frostbyte/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "net.frostbyte.FrostByteClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
